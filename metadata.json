@@ -1,0 +1,7 @@
+{
+  "name": "Granite Analysis Studio",
+  "description": "A comprehensive geological platform for analyzing granite samples, featuring geochemical modeling, mineralogical classification, and AI-powered petrogenetic insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
